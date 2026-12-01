@@ -1,4 +1,4 @@
-# cyclistic-bike-share-sql:
+# Cyclistic Bike Share Analysis
 How do Casual Riders use Cyclistic bikes differently from Member Riders?
 
 **Author:** Guillermo Campuzano
